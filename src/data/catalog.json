@@ -1,0 +1,6440 @@
+[
+  {
+    "code": "BITS C790T",
+    "title": "INDEPENDENT STUDY",
+    "credits": 2,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS C791T",
+    "title": "TEACHING PRACTICE I",
+    "credits": 1,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS C797T",
+    "title": "PH D SEMINAR",
+    "credits": 2,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS C799T",
+    "title": "PH D THESIS",
+    "credits": 40,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS E573",
+    "title": "STUDY IN ADVANCED TOPICS I",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS E574",
+    "title": "STUDY IN ADVANCED TOPICS II",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS E583",
+    "title": "CASE STUDIES I",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS E661",
+    "title": "RESEARCH METHODOLOGY I",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHERUVALATH",
+        "schedule": "W F 10 11",
+        "room": "A507",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Wednesday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Friday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": null,
+        "time": null,
+        "raw": "TBA None"
+      },
+      "comprehensive": {
+        "date": null,
+        "session": null,
+        "raw": "TBA TBA"
+      }
+    }
+  },
+  {
+    "code": "BITS E793T",
+    "title": "PRACTICE LECT SERIES I",
+    "credits": 1,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS E794T",
+    "title": "PRACTICE LECT SERIES II",
+    "credits": 1,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS F113",
+    "title": "GENERAL MATHEMATICS I",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR N",
+        "schedule": "T TH 4 W 1",
+        "room": "A505",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Kumar N",
+        "schedule": "M 1",
+        "room": "A505",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "05/10/2026, Mon 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "AN",
+        "raw": "01/12/26 (AN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "BITS F218",
+    "title": "GENERAL MATHEMATICS III",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MOHAPATRA",
+        "schedule": "M W F 9",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Mohapatra",
+        "schedule": "M 1",
+        "room": "A506",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F225",
+    "title": "INTRODUCTION TO ENVIRONMENTAL STUDIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "TIRTHA SAHA",
+        "schedule": "TBA",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 960,
+          "end": 1140,
+          "label": "BETWEEN 04:00 PM - 07:00 PM"
+        },
+        "raw": "03/10/2026, Sat BETWEEN 04:00 PM - 07:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-11-30",
+        "session": "AN",
+        "raw": "30/11/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F234",
+    "title": "INTRO TO ENGG DESIGN",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHATTERJEE",
+        "schedule": "M 4",
+        "room": "L201",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "Chatterjee",
+        "schedule": "W 4 5",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": null,
+        "time": null,
+        "raw": "TBA None"
+      },
+      "comprehensive": {
+        "date": null,
+        "session": null,
+        "raw": "TBA TBA"
+      }
+    }
+  },
+  {
+    "code": "BITS F240",
+    "title": "INTRO TO ENV & SUST SYSTEM ENG",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHAKRABORTY",
+        "schedule": "T TH 5 M 10",
+        "room": "A505",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Chakraborty",
+        "schedule": "T 1",
+        "room": "A505",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHAKRABORTY",
+        "schedule": "W 3",
+        "room": "L201",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "Chakraborty",
+        "schedule": "M 2 3",
+        "room": "L201",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "10/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-14",
+        "session": "FN",
+        "raw": "14/12/26 (FN) 10/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F314",
+    "title": "GAME THEORY AND ITS APPLICATIONS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "I",
+        "section": "1",
+        "instructor": "Edwin Jaison",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      },
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SHUKLA",
+        "schedule": "M W F 4",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "BITS F315",
+    "title": "INTRODUCTION TO COGNITIVE NEUROSCIENCE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BATHS",
+        "schedule": "M W F 8",
+        "room": "DLT7",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "06/10/2026, Tue 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-09",
+        "session": "FN",
+        "raw": "09/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "BITS F364",
+    "title": "HUMAN \u2013 COMPUTER INTERACTION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MUKHERJEE BHAKAT",
+        "schedule": "M W F 8",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "06/10/2026, Tue 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-09",
+        "session": "FN",
+        "raw": "09/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "BITS F382",
+    "title": "READING COURSE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "LIS THOMAS",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS F385",
+    "title": "INTRODUCTION TO GENDER STUDIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "K ANTONY",
+        "schedule": "M W F 9",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F417",
+    "title": "MICRO-FLUIDICS & ITS APP",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "NAMBI KRISHNAN",
+        "schedule": "M W F 4",
+        "room": "A501",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "BITS F419",
+    "title": "MANAGEMENT OF CROSS CULTURAL ENGINEERING TEAMS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MITRA",
+        "schedule": "M W F 9",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F422T",
+    "title": "THESIS",
+    "credits": 16,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "DAR",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS F423T",
+    "title": "THESIS",
+    "credits": 9,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "DAR",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS F424T",
+    "title": "THESIS",
+    "credits": 9,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "DAR",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS F437",
+    "title": "TECHNICAL COMMUNICATION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "UPADHYAY",
+        "schedule": "T TH 12 to 1.15 PM",
+        "room": "C403",
+        "meetings": []
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "Upadhyay",
+        "schedule": "T TH 5 to 6.15 PM",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": null,
+        "time": null,
+        "raw": "TBA None"
+      },
+      "comprehensive": {
+        "date": "2026-11-30",
+        "session": "AN",
+        "raw": "30/11/26 (AN) TBA"
+      }
+    }
+  },
+  {
+    "code": "BITS F441",
+    "title": "ROBOTICS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "VINAYAK PATIL",
+        "schedule": "T TH 10 F 7",
+        "room": "A601",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Friday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "08/10/2026, Thu 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "FN",
+        "raw": "16/12/26 (FN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "BITS F445",
+    "title": "NEURAL NETWORKS AND APPLICATIONS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "THOMAS",
+        "schedule": "M W F 4",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "BITS F453",
+    "title": "COMPUTATIONAL LEARNING THEORY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHALLA",
+        "schedule": "M W F 5",
+        "room": "C302",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "BITS F463",
+    "title": "CRYPTOGRAPHY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR SAHAY",
+        "schedule": "M 7 T TH 10",
+        "room": "DLT6",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "08/10/2026, Thu 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "FN",
+        "raw": "16/12/26 (FN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "BITS F464",
+    "title": "MACHINE LEARNING",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "NARASIMHAMURTHY",
+        "schedule": "M W F 9",
+        "room": "DLT7",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "10/10/2026, Sat 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-14",
+        "session": "AN",
+        "raw": "14/12/26 (AN) 10/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "BITS F471",
+    "title": "INTRODUCTION TO LARGE LANGUAGE MODELS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "TULSIDAS VERLEKAR",
+        "schedule": "T TH 5 M 10",
+        "room": "C302",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "11/10/2026, Sun 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "BITS G511",
+    "title": "ADVANCED PROJECT",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G513",
+    "title": "STUDY IN ADVANCED TOPICS",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G529",
+    "title": "RESEARCH PROJECT I",
+    "credits": 6,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G539",
+    "title": "RESEARCH PROJECT II",
+    "credits": 6,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G540",
+    "title": "RESEARCH PRACTICE",
+    "credits": 4,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G561T",
+    "title": "DISSERTATION",
+    "credits": 16,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G562T",
+    "title": "DISSERTATION",
+    "credits": 16,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G563T",
+    "title": "DISSERTATION",
+    "credits": 16,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G619",
+    "title": "PROFESSIONAL PRACTICE",
+    "credits": 4,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G620",
+    "title": "PROFESSIONAL PRACTICE I",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G621",
+    "title": "PROFESSIONAL PRACTICE II",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G629T",
+    "title": "DISSERTATION",
+    "credits": 25,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G649",
+    "title": "READING COURSE",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "BITS G654",
+    "title": "ADVANCED INSTRUMENTATION TECH",
+    "credits": 5,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F213",
+    "title": "OBJECT ORIENTED PROGRAMMING",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "JOSHI",
+        "schedule": "T TH 5 M 10",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "Das",
+        "schedule": "M W F 3",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "3",
+        "instructor": "Singha",
+        "schedule": "T TH 5 M 10",
+        "room": "C401",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "Das/ Subhadip Singha/ Joshi",
+        "schedule": "T 9 10",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "2",
+        "instructor": "Das/ Subhadip Singha/ Joshi",
+        "schedule": "F 7 8",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Friday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "10/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "FN",
+        "raw": "05/12/26 (FN) 10/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "CS F214",
+    "title": "LOGIC IN COMPUTER SC",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BASKAR",
+        "schedule": "W F 4 TH 9",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Dash",
+        "schedule": "T 1",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "07/10/2026, Wed 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-14",
+        "session": "FN",
+        "raw": "14/12/26 (FN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS F215",
+    "title": "DIGITAL DESIGN",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "N.B",
+        "schedule": "M W F 5",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "N.B, Diptendu",
+        "schedule": "W 7 8",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Chatterjee",
+        "schedule": "TH 1",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "09/10/2026, Fri 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "AN",
+        "raw": "07/12/26 (AN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "CS F222",
+    "title": "DISCR STRUC FOR COMP SCI",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GUPTA",
+        "schedule": "T TH 4 W 1",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Gupta",
+        "schedule": "M 1",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "06/10/2026, Tue 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-10",
+        "session": "FN",
+        "raw": "10/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "CS F266",
+    "title": "STUDY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F301",
+    "title": "PRINCIPLES OF PROGG LANG",
+    "credits": 2,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "JOSHI",
+        "schedule": "T TH 2",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Joshi",
+        "schedule": "F 10",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "05/10/2026, Mon 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "FN",
+        "raw": "01/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "CS F316",
+    "title": "QUANTUM ARCHITECTURE AND PROGRAMMING",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KISHORE KORGAONKAR",
+        "schedule": "M W F 4",
+        "room": "C401",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS F320",
+    "title": "FOUNDATIONS OF DATA SCIENCE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DANDA",
+        "schedule": "M 7 T TH 10",
+        "room": "DLT7",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "03/10/2026, Sat 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "FN",
+        "raw": "16/12/26 (FN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "CS F342",
+    "title": "COMPUTER ARCHITECTURE",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MANNA",
+        "schedule": "T TH 3 W 10",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "MANNA",
+        "schedule": "TH 7 8",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "09/10/2026, Fri 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-08",
+        "session": "AN",
+        "raw": "08/12/26 (AN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "CS F351",
+    "title": "THEORY OF COMPUTATION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "M W F 3",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "M Deshpande",
+        "schedule": "TH 9",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "08/10/2026, Thu 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "FN",
+        "raw": "12/12/26 (FN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "CS F362",
+    "title": "PROGRAMMING LANG & COMPILER CONSTRUCTION",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SARKAR",
+        "schedule": "TH F 2 3",
+        "room": "D104",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "05/10/2026, Mon 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "FN",
+        "raw": "01/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "CS F366",
+    "title": "LABORATORY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F367",
+    "title": "LABORATORY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F372",
+    "title": "OPERATING SYSTEMS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PAUL",
+        "schedule": "M W F 2",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Paul",
+        "schedule": "T 7 8",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Tuesday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "07/10/2026, Wed 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-04",
+        "session": "FN",
+        "raw": "04/12/26 (FN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS F376",
+    "title": "DESIGN PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F377",
+    "title": "DESIGN PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "CS F407",
+    "title": "ARTIFICIAL INTELLIGENCE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DASH/ Ashwin Srinivasan",
+        "schedule": "T TH 4 W 1",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "06/10/2026, Tue 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-10",
+        "session": "AN",
+        "raw": "10/12/26 (AN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "CS F422",
+    "title": "PARALLEL COMPUTING",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SANKET PRABHU",
+        "schedule": "M W F 4",
+        "room": "C306",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS F434",
+    "title": "DATA SCIENCE FOR HEALTHCARE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GOVEAS",
+        "schedule": "M W F 5",
+        "room": "D102",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "CS F446",
+    "title": "DATA STORAGE TECHNOLOGIES AND NETWORKS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "K RAVEENDRAN",
+        "schedule": "M W F 9",
+        "room": "C306",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "10/10/2026, Sat 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-14",
+        "session": "AN",
+        "raw": "14/12/26 (AN) 10/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "CS F469",
+    "title": "INFORMATION RETRIEVAL",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DAS",
+        "schedule": "T TH 5 M 10",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "11/10/2026, Sun 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "CS G516",
+    "title": "ADVANCED DATABASE SYSTEMS",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GAWALI",
+        "schedule": "T TH 3 W 10",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "09/10/2026, Fri 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-08",
+        "session": "AN",
+        "raw": "08/12/26 (AN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "CS G518",
+    "title": "INTERNET OF THINGS: DESIGN AND DEVELOPMENT",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SEN",
+        "schedule": "M W F 4",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS G520",
+    "title": "ADVANCED DATA MINING",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "RATHORE",
+        "schedule": "T TH 4 5",
+        "room": "D104",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": null,
+        "time": null,
+        "raw": "TBA None"
+      },
+      "comprehensive": {
+        "date": null,
+        "session": null,
+        "raw": "TBA TBA"
+      }
+    }
+  },
+  {
+    "code": "CS G525",
+    "title": "ADVANCED COMPUTER NETWORKS",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SHASHIKANT NAIK",
+        "schedule": "T TH 2 F 10",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "05/10/2026, Mon 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "AN",
+        "raw": "01/12/26 (AN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "CS G526",
+    "title": "ADVANCED ALGORITHMS AND COMPLEXITY",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BASU ROY",
+        "schedule": "M W F 2",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "07/10/2026, Wed 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-04",
+        "session": "FN",
+        "raw": "04/12/26 (FN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "CS G541",
+    "title": "PERVASIVE COMPUTING",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GHOSH",
+        "schedule": "M W F 8",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "06/10/2026, Tue 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-09",
+        "session": "FN",
+        "raw": "09/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "CS G553",
+    "title": "RECONFIGURABLE COMPUTING",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PRINCE",
+        "schedule": "T TH 3 W 10",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "Prince",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "09/10/2026, Fri 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-08",
+        "session": "AN",
+        "raw": "08/12/26 (AN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "CS G623",
+    "title": "ADVANCED OPERATING SYSTEMS",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "K RAVEENDRAN",
+        "schedule": "M W F 3",
+        "room": "D103",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "08/10/2026, Thu 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "FN",
+        "raw": "12/12/26 (FN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "CS U111",
+    "title": "COMPUTATIONAL THINKING AND PROGRAMMING",
+    "credits": 12,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MANEKAR",
+        "schedule": "M W F 5",
+        "room": "LT3",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "Chakrabarty",
+        "schedule": "T TH F 8",
+        "room": "LT3",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "3",
+        "instructor": "Sandesh Kamath",
+        "schedule": "T TH F 9",
+        "room": "LT3",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "P",
+        "section": "1",
+        "instructor": "Gawali",
+        "schedule": "M 7 8",
+        "room": "CC 219",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "09/10/2026, Fri 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-08",
+        "session": "FN",
+        "raw": "08/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "GS F211",
+    "title": "MODERN POLITICAL CONCEPTS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DA SILVA",
+        "schedule": "T TH 5 M 10",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "05/10/2026, Mon 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "GS F212",
+    "title": "ENVIRONMENT, DEVELOPMENT & CLIMATE CHANGE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR CHATURVEDI",
+        "schedule": "M 7 T TH 10",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "08/10/2026, Thu 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "AN",
+        "raw": "16/12/26 (AN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "GS F231",
+    "title": "DYNAMICS OF SOCIAL CHANGE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GOSWAMI",
+        "schedule": "M W F 5",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "GS F232",
+    "title": "INTRODUCTORY PSYCHOLOGY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "S",
+        "schedule": "M W F 3",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "GS F233",
+    "title": "PUBLIC POLICY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR CHATURVEDI",
+        "schedule": "T TH 4 W 1",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "06/10/2026, Tue 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-10",
+        "session": "AN",
+        "raw": "10/12/26 (AN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "GS F234",
+    "title": "DEVELOPMENT ECONOMICS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PRASAD PRADHAN",
+        "schedule": "T TH 5 M 10",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "05/10/2026, Mon 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "GS F242",
+    "title": "CULTURAL STUDIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GEETHA KRISHNAMURTHY",
+        "schedule": "M W F 3",
+        "room": "A507",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "GS F322",
+    "title": "CRITICAL ANALYSIS OF LITERATURE AND CINEMA",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "B",
+        "schedule": "M W F 2",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "FN",
+        "raw": "01/12/26 (FN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F222",
+    "title": "LINGUISTICS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GEETHA KRISHNAMURTHY",
+        "schedule": "M W F 9",
+        "room": "A602",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "HSS F226",
+    "title": "POSTMODERNISM",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "K ANTONY",
+        "schedule": "M W F 3",
+        "room": "A508",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F232",
+    "title": "INTRODUCTION TO DEVELOPMENT STUDIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DA SILVA",
+        "schedule": "T TH 2 F 10",
+        "room": "A601",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F235",
+    "title": "INTRODUCTORY PHILOSOPHY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "AG",
+        "schedule": "M W F 9",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "HSS F253",
+    "title": "UPCYCLING THEORY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SUSANNAH HUMMEL",
+        "schedule": "M W F 4",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "HSS F254",
+    "title": "FOOD HUMANITIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "MITRA",
+        "schedule": "M W F 3",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F266",
+    "title": "STUDY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "CHERUVALATH",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "HSS F314",
+    "title": "MARITIME STUDIES AND BLUE ECONOMY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PRASAD PRADHAN",
+        "schedule": "M W F 4",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "HSS F317",
+    "title": "INTRODUCTION TO GLOBALIZATION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SARKAR",
+        "schedule": "T TH 2 F 10",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F318",
+    "title": "INTRODUCTION TO ANTHROPOLOGY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GOSWAMI",
+        "schedule": "M W F 2",
+        "room": "A601",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F332",
+    "title": "CINEMATIC ART",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CAITRIONA BLANEY",
+        "schedule": "M W F 3",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Friday",
+            "start": 600,
+            "end": 650
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F334",
+    "title": "SRIMAD BHAGAVAD GITA",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "AG/ Vadiraj Hemadri/ Srivastava",
+        "schedule": "T TH 10",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "08/10/2026, Thu 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "AN",
+        "raw": "16/12/26 (AN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "HSS F337",
+    "title": "ENGLISH LITERARY FORMS AND MOVEMENTS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BHATTACHARYA",
+        "schedule": "M W F 9",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "HSS F338",
+    "title": "COMPARATIVE INDIAN LITERATURE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BHATTACHARYA",
+        "schedule": "M W F 4",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "07/10/2026, Wed 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "AN",
+        "raw": "05/12/26 (AN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "HSS F343",
+    "title": "PROFESSIONAL ETHICS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHERUVALATH",
+        "schedule": "M W F 2",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F347",
+    "title": "INTRODUCTION TO CARNATIC MUSIC",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CHERUVALATH",
+        "schedule": "M W F 5",
+        "room": "A507",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "CHERUVALATH",
+        "schedule": "M W F 9",
+        "room": "A507",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "HSS F349",
+    "title": "ECOCRITICISM",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "ALEX/ Kathryn Susannah",
+        "schedule": "M W F 2",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F362",
+    "title": "LOCAL GOVERNANCE AND PARTICIPATION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR BERA",
+        "schedule": "T TH 2 F 10",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F363",
+    "title": "DISASTER AND DEVELOPMENT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR BERA",
+        "schedule": "T TH 5 M 10",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "05/10/2026, Mon 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "HSS F368",
+    "title": "ASIAN CINEMAS AND CULTURES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "CAITRIONA BLANEY",
+        "schedule": "T TH 3 W 10",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F371",
+    "title": "CITIES-LIFE, ISSUES AND CONFLICTS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SARKAR",
+        "schedule": "T TH 5 M 10",
+        "room": "A507",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "05/10/2026, Mon 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "FN",
+        "raw": "03/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "HSS F372",
+    "title": "INTRODUCTION TO SOCIAL PSYCHOLOGY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "S",
+        "schedule": "M W F 9",
+        "room": "C404",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "HSS F373",
+    "title": "SHAKESPEARE AND POPULAR CULTURE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DATTA",
+        "schedule": "M 7 T TH 10",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "08/10/2026, Thu 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-16",
+        "session": "AN",
+        "raw": "16/12/26 (AN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "HSS F383",
+    "title": "INTRODUCTION TO MUSEUM STUDIES MUSEUM STUDIES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "DATTA",
+        "schedule": "T TH 3 W 10",
+        "room": "C302",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "11/10/2026, Sun 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "AN",
+        "raw": "12/12/26 (AN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "HSS F391",
+    "title": "ACOUSTIC HUMANITIES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "ALEX SWAIN Singh Tomar Swain, Narayan Bacher, Mahendra Singh Swain, Mriganka Biswas Manjarekar, Tarakanath Singh Tomar, Mriganka Tarakanath Kobaku Swain Singh Tomar",
+        "schedule": "M W F 9 M W F 4 T TH 4 W 1 T 8 9 W 4 5 W 7 8 TH 8 9 F 7 8 M 1 M 1",
+        "room": "C302 DLT7 DLT8 DLT7 DLT8",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          },
+          {
+            "day": "Tuesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          },
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM 02:00 PM - 03:30 PM"
+        },
+        "raw": "03/10/2026, Sat 06/10/2026, Tue 11:30 AM - 01:00 PM 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "FN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat 10/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "MATH F211",
+    "title": "MATHEMATICS III",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "Setia/ Minhajul",
+        "schedule": "M W F 2",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "S",
+        "schedule": "M W F 9",
+        "room": "LT1",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "3",
+        "instructor": "Goel/Pradeep Boggarapu",
+        "schedule": "M W F 9",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "4",
+        "instructor": "KUMAR",
+        "schedule": "T TH 2 F 10",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Thirupathi",
+        "schedule": "T 7",
+        "room": "C402",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "2",
+        "instructor": "Vinod Alavani",
+        "schedule": "T 7",
+        "room": "C404",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "3",
+        "instructor": "Garg",
+        "schedule": "T 7",
+        "room": "C306",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "4",
+        "instructor": "Avinash Manerikar",
+        "schedule": "T 7",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "5",
+        "instructor": "Prajakta Ashok",
+        "schedule": "T 7",
+        "room": "C302",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "6",
+        "instructor": "Sihag",
+        "schedule": "T 7",
+        "room": "A602",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "7",
+        "instructor": "Kumar Sharma",
+        "schedule": "T 9",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "8",
+        "instructor": "Thirupathi",
+        "schedule": "TH 7",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "9",
+        "instructor": "Vinod Alavani",
+        "schedule": "TH 7",
+        "room": "C306",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "10",
+        "instructor": "Garg",
+        "schedule": "TH 7",
+        "room": "C308",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "11",
+        "instructor": "Avinash Manerikar",
+        "schedule": "TH 7",
+        "room": "C404",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "12",
+        "instructor": "Prajakta Ashok",
+        "schedule": "TH 7",
+        "room": "A602",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "13",
+        "instructor": "Sihag",
+        "schedule": "TH 7",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "14",
+        "instructor": "Kumar Sharma",
+        "schedule": "TH 7",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "05/10/2026, Mon 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-02",
+        "session": "FN",
+        "raw": "02/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "MATH F212",
+    "title": "OPTIMIZATION",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR PANDEY",
+        "schedule": "M W F 4",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Kumar Pandey/Rane Poonam",
+        "schedule": "F 7",
+        "room": "LT2",
+        "meetings": [
+          {
+            "day": "Friday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-07",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "07/10/2026, Wed 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-05",
+        "session": "FN",
+        "raw": "05/12/26 (FN) 07/10/2026, Wed"
+      }
+    }
+  },
+  {
+    "code": "MATH F213",
+    "title": "DISCREET MATHEMATICS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SINGH",
+        "schedule": "M W F 5",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Singh/ Darshan Gokuldas",
+        "schedule": "W 7",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Wednesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "09/10/2026, Fri 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "AN",
+        "raw": "07/12/26 (AN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "MATH F214",
+    "title": "ELEMENTARY REAL ANALYSIS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "BHATTACHARJEE",
+        "schedule": "T TH 4 W 1",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Bhattacharjee/Shikha P",
+        "schedule": "TH 9",
+        "room": "DLT5",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 840,
+          "end": 930,
+          "label": "02:00 PM - 03:30 PM"
+        },
+        "raw": "06/10/2026, Tue 02:00 PM - 03:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-10",
+        "session": "FN",
+        "raw": "10/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "MATH F215",
+    "title": "ALGEBRA I",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PAUL",
+        "schedule": "T TH 5 M 10",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Paul",
+        "schedule": "T 9",
+        "room": "C301",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "10/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-14",
+        "session": "FN",
+        "raw": "14/12/26 (FN) 10/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "MATH F266",
+    "title": "STUDY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR N",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "MATH F311",
+    "title": "INTRODUCTION TO TOPOLOGY",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "THAMBAN NAIR",
+        "schedule": "M W F 2",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Thamban Nair",
+        "schedule": "TH 7",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-08",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "08/10/2026, Thu 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-03",
+        "session": "AN",
+        "raw": "03/12/26 (AN) 08/10/2026, Thu"
+      }
+    }
+  },
+  {
+    "code": "MATH F312",
+    "title": "ORDINARY DIFFERENTIAL EQUATIONS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": null,
+        "schedule": "T TH 3 W 10",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Thursday",
+            "start": 600,
+            "end": 650
+          },
+          {
+            "day": "Wednesday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": null,
+        "schedule": "TH 8",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-11",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "11/10/2026, Sun 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-12",
+        "session": "FN",
+        "raw": "12/12/26 (FN) 11/10/2026, Sun"
+      }
+    }
+  },
+  {
+    "code": "MATH F313",
+    "title": "NUMERICAL ANALYSIS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "PALLA",
+        "schedule": "T TH 2 F 10",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Thursday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Palla",
+        "schedule": "T 7",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 840,
+            "end": 890
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "05/10/2026, Mon 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "FN",
+        "raw": "01/12/26 (FN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "MATH F314",
+    "title": "ALGEBRA-II",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "G NAIR",
+        "schedule": "M W F 11",
+        "room": "C404",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Wednesday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Friday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "03/10/2026, Sat 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-13",
+        "session": "AN",
+        "raw": "13/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "MATH F315",
+    "title": "INTRODUCTION TO STATISTICAL INFERENCE",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "GONDHALI",
+        "schedule": "M W F 5",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "MATH F366",
+    "title": "LABORATORY PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR N",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "MATH F377",
+    "title": "DESIGN PROJECT",
+    "credits": 3,
+    "components": [
+      {
+        "component": "R",
+        "section": "1",
+        "instructor": "KUMAR N",
+        "schedule": "",
+        "room": null,
+        "meetings": []
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "MATH F428",
+    "title": "TIME SERIES ANALYSIS AND FORECASTING",
+    "credits": 4,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SHARMA",
+        "schedule": "M W F 9",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-03",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-15",
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
+      }
+    }
+  },
+  {
+    "code": "MATH F432",
+    "title": "APPLIED STATISTICAL METHODS",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KESHARI SAHOO/ Shreyashi",
+        "schedule": "M W F 8",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "06/10/2026, Tue 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-09",
+        "session": "FN",
+        "raw": "09/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "MATH F441",
+    "title": "DISCRETE MATHEMATICAL STRUCTURES",
+    "credits": 3,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "M DESHPANDE",
+        "schedule": "M W F 8",
+        "room": "DLT6",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-06",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "06/10/2026, Tue 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-09",
+        "session": "FN",
+        "raw": "09/12/26 (FN) 06/10/2026, Tue"
+      }
+    }
+  },
+  {
+    "code": "MATH G513",
+    "title": "TOPICS IN ALGEBRA",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "G NAIR",
+        "schedule": "M W F 11",
+        "room": "C404",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Wednesday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Friday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": null,
+      "comprehensive": null
+    }
+  },
+  {
+    "code": "MATH G515",
+    "title": "TOPICS IN DIFFERENTIAL EQUATIONS",
+    "credits": 5,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "KUMAR PANI",
+        "schedule": "M W F 5",
+        "room": "A505",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-09",
+        "time": {
+          "start": 570,
+          "end": 660,
+          "label": "09:30 AM - 11:00 AM"
+        },
+        "raw": "09/10/2026, Fri 09:30 AM - 11:00 AM"
+      },
+      "comprehensive": {
+        "date": "2026-12-07",
+        "session": "FN",
+        "raw": "07/12/26 (FN) 09/10/2026, Fri"
+      }
+    }
+  },
+  {
+    "code": "MATH U101",
+    "title": "MULTIVARIABLE CALCULUS",
+    "credits": 10,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "Paul/ Saranya G Nair",
+        "schedule": "M W F 4",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "Gondhali",
+        "schedule": "T TH 4 W 1",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "3",
+        "instructor": "KUMAR NAGAR",
+        "schedule": "T TH F 8",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "4",
+        "instructor": "Kumar Pani/ Tarkeshwar",
+        "schedule": "T TH F 9",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 960,
+            "end": 1010
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "T Das",
+        "schedule": "M 1",
+        "room": "C401",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "2",
+        "instructor": "Varghese",
+        "schedule": "M 1",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "3",
+        "instructor": "Tushar Parab",
+        "schedule": "M 1",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "4",
+        "instructor": "Narayan Naik",
+        "schedule": "M 1",
+        "room": "A601",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "5",
+        "instructor": "Alla Rakkha",
+        "schedule": "M 1",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "6",
+        "instructor": "T U",
+        "schedule": "M 1",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "7",
+        "instructor": "Parab",
+        "schedule": "M 1",
+        "room": "A508",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "8",
+        "instructor": "T Das",
+        "schedule": "TH 1",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "9",
+        "instructor": "Varghese",
+        "schedule": "TH 1",
+        "room": "A604",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "10",
+        "instructor": "Tushar Parab",
+        "schedule": "TH 1",
+        "room": "A603",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "11",
+        "instructor": "Narayan Naik",
+        "schedule": "TH 1",
+        "room": "A601",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "12",
+        "instructor": "Alla Rakkha",
+        "schedule": "TH 1",
+        "room": "A502",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "13",
+        "instructor": "T U",
+        "schedule": "TH 1",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "14",
+        "instructor": "Parab",
+        "schedule": "TH 1",
+        "room": "A508",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-05",
+        "time": {
+          "start": 690,
+          "end": 780,
+          "label": "11:30 AM - 01:00 PM"
+        },
+        "raw": "05/10/2026, Mon 11:30 AM - 01:00 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-01",
+        "session": "AN",
+        "raw": "01/12/26 (AN) 05/10/2026, Mon"
+      }
+    }
+  },
+  {
+    "code": "MATH U113",
+    "title": "PROBABILITY & STATISTICS",
+    "credits": 12,
+    "components": [
+      {
+        "component": "L",
+        "section": "1",
+        "instructor": "SHAMEEM AKHTAR",
+        "schedule": "M W F 2",
+        "room": "LT3",
+        "meetings": [
+          {
+            "day": "Monday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Wednesday",
+            "start": 540,
+            "end": 590
+          },
+          {
+            "day": "Friday",
+            "start": 540,
+            "end": 590
+          }
+        ]
+      },
+      {
+        "component": "L",
+        "section": "2",
+        "instructor": "Basak",
+        "schedule": "T TH 5 M 10",
+        "room": "LT3",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "1",
+        "instructor": "Parveen",
+        "schedule": "T 10 11",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Tuesday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "2",
+        "instructor": "Jatin Suresh",
+        "schedule": "T 10 11",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Tuesday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "3",
+        "instructor": "Naik",
+        "schedule": "T 10 11",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Tuesday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "4",
+        "instructor": "R Magar",
+        "schedule": "T 10 11",
+        "room": "A602",
+        "meetings": [
+          {
+            "day": "Tuesday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Tuesday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "5",
+        "instructor": "Parveen",
+        "schedule": "TH 10 11",
+        "room": "LT4",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "6",
+        "instructor": "Jatin Suresh",
+        "schedule": "TH 10 11",
+        "room": "A605",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "7",
+        "instructor": "Naik",
+        "schedule": "TH 10 11",
+        "room": "A503",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1080,
+            "end": 1130
+          }
+        ]
+      },
+      {
+        "component": "T",
+        "section": "8",
+        "instructor": "R Magar KIRAN DINKAR Kiran Dinkar RANJAN Ranjan S PANICKER S Panicker , Pravin M Singru, Vikas Vinayak S Panicker , Pravin M Singru, Vikas Vinayak S Panicker HEMADRI Patil, Shibu Clement, Pritanshu Hemadri , Ranjit Patil, Shibu Hemadri",
+        "schedule": "TH 10 11 T TH 5 M 10 T 1 M W F 5 M 1 T TH 4 TH 8 9 F 7 8 W 1 M W F 4 T 8 9 W 7 8 TH 1",
+        "room": "A602 A602 A602 A602 A602 A602 A602 A602 A602",
+        "meetings": [
+          {
+            "day": "Thursday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Thursday",
+            "start": 1080,
+            "end": 1130
+          },
+          {
+            "day": "Tuesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Thursday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 1020,
+            "end": 1070
+          },
+          {
+            "day": "Tuesday",
+            "start": 480,
+            "end": 530
+          },
+          {
+            "day": "Monday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Wednesday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Friday",
+            "start": 720,
+            "end": 770
+          },
+          {
+            "day": "Monday",
+            "start": 480,
+            "end": 530
+          },
+          {
+            "day": "Tuesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Thursday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Friday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Friday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Wednesday",
+            "start": 480,
+            "end": 530
+          },
+          {
+            "day": "Monday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Wednesday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Friday",
+            "start": 660,
+            "end": 710
+          },
+          {
+            "day": "Tuesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Tuesday",
+            "start": 960,
+            "end": 1010
+          },
+          {
+            "day": "Wednesday",
+            "start": 840,
+            "end": 890
+          },
+          {
+            "day": "Wednesday",
+            "start": 900,
+            "end": 950
+          },
+          {
+            "day": "Thursday",
+            "start": 480,
+            "end": 530
+          }
+        ]
+      }
+    ],
+    "exam": {
+      "midsem": {
+        "date": "2026-10-10",
+        "time": {
+          "start": 960,
+          "end": 1050,
+          "label": "04:00 PM - 05:30 PM"
+        },
+        "raw": "10/10/2026, Sat 04:00 PM - 05:30 PM"
+      },
+      "comprehensive": {
+        "date": "2026-12-11",
+        "session": "AN",
+        "raw": "11/12/26 (AN) 10/10/2026, Sat"
+      }
+    }
+  }
+]

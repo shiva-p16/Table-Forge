@@ -4486,7 +4486,7 @@
   },
   {
     "code": "HSS F383",
-    "title": "INTRODUCTION TO MUSEUM STUDIES MUSEUM STUDIES",
+    "title": "INTRODUCTION TO MUSEUM STUDIES",
     "credits": 3,
     "components": [
       {
@@ -4533,15 +4533,15 @@
   },
   {
     "code": "HSS F391",
-    "title": "ACOUSTIC HUMANITIES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES ELECTRICAL MACHINES",
+    "title": "ACOUSTIC HUMANITIES",
     "credits": 3,
     "components": [
       {
         "component": "L",
         "section": "1",
-        "instructor": "ALEX SWAIN Singh Tomar Swain, Narayan Bacher, Mahendra Singh Swain, Mriganka Biswas Manjarekar, Tarakanath Singh Tomar, Mriganka Tarakanath Kobaku Swain Singh Tomar",
-        "schedule": "M W F 9 M W F 4 T TH 4 W 1 T 8 9 W 4 5 W 7 8 TH 8 9 F 7 8 M 1 M 1",
-        "room": "C302 DLT7 DLT8 DLT7 DLT8",
+        "instructor": "ALEX",
+        "schedule": "M W F 9",
+        "room": "C302",
         "meetings": [
           {
             "day": "Monday",
@@ -4557,96 +4557,6 @@
             "day": "Friday",
             "start": 960,
             "end": 1010
-          },
-          {
-            "day": "Monday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Wednesday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Friday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Tuesday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Thursday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Wednesday",
-            "start": 480,
-            "end": 530
-          },
-          {
-            "day": "Tuesday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Tuesday",
-            "start": 960,
-            "end": 1010
-          },
-          {
-            "day": "Wednesday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Wednesday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Wednesday",
-            "start": 840,
-            "end": 890
-          },
-          {
-            "day": "Wednesday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Thursday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Thursday",
-            "start": 960,
-            "end": 1010
-          },
-          {
-            "day": "Friday",
-            "start": 840,
-            "end": 890
-          },
-          {
-            "day": "Friday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Monday",
-            "start": 480,
-            "end": 530
-          },
-          {
-            "day": "Monday",
-            "start": 480,
-            "end": 530
           }
         ]
       }
@@ -4657,14 +4567,14 @@
         "time": {
           "start": 690,
           "end": 780,
-          "label": "11:30 AM - 01:00 PM 02:00 PM - 03:30 PM"
+          "label": "11:30 AM - 01:00 PM"
         },
-        "raw": "03/10/2026, Sat 06/10/2026, Tue 11:30 AM - 01:00 PM 02:00 PM - 03:30 PM"
+        "raw": "03/10/2026, Sat 11:30 AM - 01:00 PM"
       },
       "comprehensive": {
         "date": "2026-12-15",
-        "session": "FN",
-        "raw": "15/12/26 (AN) 03/10/2026, Sat 10/12/26 (FN) 06/10/2026, Tue"
+        "session": "AN",
+        "raw": "15/12/26 (AN) 03/10/2026, Sat"
       }
     }
   },
@@ -6288,9 +6198,9 @@
       {
         "component": "T",
         "section": "8",
-        "instructor": "R Magar KIRAN DINKAR Kiran Dinkar RANJAN Ranjan S PANICKER S Panicker , Pravin M Singru, Vikas Vinayak S Panicker , Pravin M Singru, Vikas Vinayak S Panicker HEMADRI Patil, Shibu Clement, Pritanshu Hemadri , Ranjit Patil, Shibu Hemadri",
-        "schedule": "TH 10 11 T TH 5 M 10 T 1 M W F 5 M 1 T TH 4 TH 8 9 F 7 8 W 1 M W F 4 T 8 9 W 7 8 TH 1",
-        "room": "A602 A602 A602 A602 A602 A602 A602 A602 A602",
+        "instructor": "R Magar",
+        "schedule": "TH 10 11",
+        "room": "A602",
         "meetings": [
           {
             "day": "Thursday",
@@ -6301,121 +6211,6 @@
             "day": "Thursday",
             "start": 1080,
             "end": 1130
-          },
-          {
-            "day": "Tuesday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Thursday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Monday",
-            "start": 1020,
-            "end": 1070
-          },
-          {
-            "day": "Tuesday",
-            "start": 480,
-            "end": 530
-          },
-          {
-            "day": "Monday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Wednesday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Friday",
-            "start": 720,
-            "end": 770
-          },
-          {
-            "day": "Monday",
-            "start": 480,
-            "end": 530
-          },
-          {
-            "day": "Tuesday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Thursday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Thursday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Thursday",
-            "start": 960,
-            "end": 1010
-          },
-          {
-            "day": "Friday",
-            "start": 840,
-            "end": 890
-          },
-          {
-            "day": "Friday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Wednesday",
-            "start": 480,
-            "end": 530
-          },
-          {
-            "day": "Monday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Wednesday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Friday",
-            "start": 660,
-            "end": 710
-          },
-          {
-            "day": "Tuesday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Tuesday",
-            "start": 960,
-            "end": 1010
-          },
-          {
-            "day": "Wednesday",
-            "start": 840,
-            "end": 890
-          },
-          {
-            "day": "Wednesday",
-            "start": 900,
-            "end": 950
-          },
-          {
-            "day": "Thursday",
-            "start": 480,
-            "end": 530
           }
         ]
       }

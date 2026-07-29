@@ -65,7 +65,7 @@ function App() {
       const matchesType = courseType === "All" || course.code.startsWith(`${courseType} `);
       const matchesSearch = !search || courseName(course).toLowerCase().includes(search);
       return matchesType && matchesSearch;
-    }).slice(0, search ? 40 : 18);
+    });
   }, [courseType, query]);
 
   const addCourse = (course) => setSelected((current) => current.some((item) => item.code === course.code) ? current : [...current, { code: course.code, offeringKeys: defaultOfferings(course) }]);

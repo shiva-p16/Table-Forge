@@ -19,11 +19,19 @@ OUTPUT = ROOT / "src" / "data" / "catalog.json"
 PREFIXES = {"CS", "MATH", "BITS", "GS", "HSS"}
 DAY_MAP = {"M": "Monday", "T": "Tuesday", "W": "Wednesday", "TH": "Thursday", "F": "Friday", "S": "Saturday"}
 DAY_TOKENS = set(DAY_MAP)
-CODE_RE = re.compile(r"^(CS|MATH|BITS|GS|HSS)\s+[A-Z]\d{3,4}[A-Z]?$", re.I)
+COURSE_CODE_RE = re.compile(r"^[A-Z]{2,5}\s+[A-Z]\d{3,4}[A-Z]?$", re.I)
 
 
 def clean(words):
     return " ".join(word[4] for word in sorted(words, key=lambda item: (round(item[1], 1), item[0]))).strip()
+
+
+def normalise_title(value):
+    words = value.split()
+    for size in range(len(words) // 2, 0, -1):
+        if words[-size:] == words[-2 * size:-size]:
+            return " ".join(words[:-size])
+    return value
 
 
 def normalise_date(value: str | None):
@@ -109,7 +117,7 @@ def row_anchors(words):
             by_y[round(word[1], 1)].append(word)
     for y, row_words in by_y.items():
         candidate = clean(row_words)
-        if CODE_RE.match(candidate):
+        if COURSE_CODE_RE.match(candidate):
             anchors.append(y)
     return sorted(anchors)
 
@@ -122,9 +130,9 @@ def extract_rows(page):
         end_y = anchors[index + 1] if index + 1 < len(anchors) else 900
         row = [word for word in words if start_y - 0.2 <= word[1] < end_y - 0.2]
         code = clean([word for word in row if word[0] < 95 and abs(word[1] - start_y) < 0.3])
-        if not CODE_RE.match(code):
+        if not COURSE_CODE_RE.match(code):
             continue
-        title = clean([word for word in row if 95 <= word[0] < 220])
+        title = normalise_title(clean([word for word in row if 95 <= word[0] < 220]))
         credits = clean([word for word in row if 220 <= word[0] < 290 and abs(word[1] - start_y) < 0.3])
         component = clean([word for word in row if 290 <= word[0] < 320 and abs(word[1] - start_y) < 0.3])
         section_words = [word for word in row if 320 <= word[0] < 350 and abs(word[1] - start_y) < 0.3]
